@@ -1,0 +1,369 @@
+<!-- LETS LEARN SOME NEW ELEMENT 
+  
+1]img element is also a void element
+  a) img element has its own properties
+     first one is 'object-fit' it allows us to ajust the dimentions (height and width)of the image 
+     for example 'cover'(it covers the exact area according to the dimentions),
+     'contain'(the entire image will shrink till it acquires the area of the given dimention)
+     second one is 'object-position' it allows us the set the position of the image it can be at 
+     the top,bottom,left ,right
+     SOME EXAMPLE{
+                width:300px;
+                height: 300px;
+                object-fit: contain;
+                object-position: right;
+                border-width:2px ;
+                border-style: solid;
+                border-color:red;
+                }   
+    in order to create a  ROUBDED IMAGE we set 'border-radius:50%;'
+    b) if we just ajust attribute it automatically ajust the height 
+
+2] 'input' element is also a void element 
+   a) attributes of the input:
+   1) 'type' attributes such as 'text' , 'checkbox'   
+   2)'placeholder' attribute it basically gives the name to the text bar 
+     we can even style it according our wil 
+3] Types of elements:-
+   a)block element=takes up the entire line in their container
+   b)inline block element= takes the space as much as required
+   c) inline element=appear with the line of text
+4] NEW PROPERTY CALLED ''CSS DISPLAY PROPERTY' (used to switch between block and inline block )     
+5] NEW ELEMENT CALLED 'div' also called as division. <div> = just a box . In default its a block 
+   element
+   KEY FEATURE OF THE <div> = it can contain any other element
+6] NESTEED LAYOUT TECHNIQUE
+   In general there are 2 types of layout' VERTICAL LAYOUT' and 'HORIZONTAL LAYOUT'
+NEW CSS PROPERTIES
+
+7] Media queryy alllows us to make the changes after a specific width
+   and ex.
+   
+   @media (max-width:750px) {
+            .video-grid{
+                grid-template-columns: 1fr 1fr ;
+            }
+
+        }
+            @media (min-width:751px) and (max-width:999px){
+            .video-grid{
+                grid-template-columns: 1fr 1fr 1fr ;
+            }
+
+            
+        }
+
+        @media  (max-width:1000px) {
+            .video-grid{
+                grid-template-columns:1fr 1fr 1fr 1fr;
+            }
+            
+        }
+   it can be used when we need to ajust the number of videos on the page when we resize the
+    the page
+8] Insead of using padding in all directions like top bottom left right
+    use can simply use the css property 'padding'
+    EX.   padding: 4px 10px;
+     The 1st value determines the vertical padding ans 2nd value determines the horizontal padding
+     another example
+     padding: 4px 20px 30px 12px
+    a) first value  determines  thepadding at top
+    b) second value dtermines the padding at right
+    c)third value determines the padding at bottom
+    d)fourth value determines the padding at left
+     TRICK: move clockwise
+     and same goes for 'margin'
+9] Same goes with the border
+EX boder: 1px solid rgb: white;
+    a) first value deternines the width
+    b) second value determines the style
+    c) third value determines the color  
+10] Next is "inheritance" it means if we apply a style to the outer element
+    gets passed on to the inside elements
+    NO ALL PROPERTIES ARE EFFECTED WITH INHERITANCE it mostly works wth texts 
+    doesnt effect the padding margins etc 
+11] Semantic elements it works same as <div> but has different meaning to screen reader
+    ex of Semantic element are <header></header>
+    and <nav></nav>  
+    a) we use 'header' for heading
+    b)" nav" for the sidebar
+    c) "main" for the main content on the page
+    d)"section" to highlight any section in the main section       -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>YouTube.com clone</title>
+
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/text.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+ <link rel="stylesheet" href="styles/General.css">
+<link rel="stylesheet" href="styles/Header.css">
+<link rel="stylesheet" href="styles/video.css">
+<link rel="stylesheet" href="styles/sidebar.css">
+
+    
+</head>
+
+<body>
+    <header class="header">
+        <div class="left-section">
+        <img  class="hamburger-menu" src="icons/hamburger-menu.svg" rel="stylesheet">
+        <img class="youtube-logo"src="icons/youtube-logo.svg" rel="stylesheet">
+        </div>
+
+        <div class="middle-section">
+            <input class="search-bar" type="text" placeholder="Search">
+            <button class="search-button">
+                <img src="icons/search.svg"  class="search-icon">
+                 <div class="tooltip">Search</div>
+            </button>
+            <button class="voice-search-button">
+                <img src="icons/voice-search-icon.svg" class="voice-search-icon">
+                 <div class="tooltip">Search with your voice</div>
+            </button>    
+        </div>
+
+        <div class="right-section">
+            <div class="upload-icon-container"> 
+                <img src="icons/upload.svg" class="upload-icon">
+                 <div class="tooltip">Create</div>
+            </div>
+            <div class="youtube-apps-icon-container">
+               <img src="icons/youtube-apps.svg" class="youtube-apps-icon">
+               <div class="tooltip">YouTube Apps</div>
+            </div>
+          
+          
+           <div class="notifications-icon-container">
+           <img src="icons/notifications.svg" class="notifications-icon">
+           <div class="notifications-count">
+            3
+           </div>
+           <div class="tooltip">Notifications</div>             
+           </div>         
+           <img src="channel profie pic/my-channel.jpeg" class="current-user-pic">
+        </div>
+    </header>
+
+    <nav class="sidebar">
+    <div class="sidebar-link">
+        <img src="icons/home.svg" >
+        <div>Home</div>
+    </div>    
+    <div class="sidebar-link">
+          <img src="icons/explore.svg" >
+           <div>Explore</div>
+    </div>   
+    <div class="sidebar-link">
+          <img src="icons/subscriptions.svg" >
+          <div>Subscriptions</div>
+    </div>     
+    <div class="sidebar-link">
+          <img src="icons/originals.svg" >
+          <div>originals</div>
+    </div>
+         <div class="sidebar-link">
+          <img src="icons/youtube-music.svg" >
+          <div>YouTube Music</div>
+    </div>
+         <div class="sidebar-link">
+          <img src="icons/library.svg" >
+            <div>library</div>
+    </div>
+   
+    
+</nav>
+
+<main>
+    <section class="video-grid">
+    <div class="video-preview">
+
+        <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnails/thumbnail-1.webp">
+            <div class="video-time">14:20</div>
+        </div >
+       
+        <div class="video-info-grid">
+            <div class="channel-picture">
+
+                <img class="profile-pic" src="channel profie pic/channel-1.jpeg">
+            </div>
+
+            <div class="video-info">
+                <p class="video-title">
+                    Talking Tech and AI with Google
+                    CEO Sunder Pichai
+                </p>
+
+                <p class="video-author">
+                    Marques Brownlee
+                </p>
+
+                <p class="video-stats">
+                    3.4M &#183; 6 months ago
+                </p>
+            </div>
+        </div>
+    </div>
+
+<div class="video-preview">
+
+        <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnails/thumbnail-2.webp">
+            <div class="video-time">8:22</div>
+        </div>
+        <div class="video-info-grid">
+            <div class="channel-picture">
+
+                <img class="profile-pic" src="channel profie pic/channel-2.jpeg">
+            </div>
+
+            <div class="video-info">
+                <p class="video-title">                    
+               Try Not To Laugh Challenge #9
+                </p>
+
+                <p class="video-author">
+                    Markiplier
+                </p>
+
+                <p class="video-stats">
+                    19M &#183; 4 years ago
+                </p>
+            </div>
+        </div>
+    </div>
+
+ <div class="video-preview">
+
+        <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnails/thumbnail-3.webp">
+            <div class="video-time">9:13</div>
+        </div >
+        <div class="video-info-grid">
+            <div class="channel-picture">
+
+                <img class="profile-pic" src="channel profie pic/channel-3.jpeg">
+            </div>
+
+            <div class="video-info">
+                <p class="video-title">
+                    Crazy Tik Toks Taken Moments Before DISASTER
+                </p>
+
+                <p class="video-author">
+                    SSSniperWolf
+                </p>
+
+                <p class="video-stats">
+                    12M views &#183; 1 year ago
+                </p>
+            </div>
+        </div>
+    </div>
+
+<div class="video-preview">
+
+        <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnails/thumbnail-4.webp">
+            <div class="video-time">22:09</div>
+        </div>
+        <div class="video-info-grid">
+            <div class="channel-picture">
+
+                <img class="profile-pic" src="channel profie pic/channel-4.jpeg">
+            </div>
+
+            <div class="video-info">
+                <p class="video-title">
+                    The Simplest Math Problem No One Can Solve - Collatz...              
+                </p>
+
+                <p class="video-author">
+                  Veritasium
+                </p>
+                  
+                <p class="video-stats">
+                   18M views &#183; 4 months ago
+                </p>
+            </div>
+        </div>
+    </div>
+
+ <div class="video-preview">
+
+        <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnails/thumbnail-5.webp">
+            <div class="video-time">11:17</div>
+        </div >
+        <div class="video-info-grid">
+            <div class="channel-picture">
+
+                <img class="profile-pic" src="channel profie pic/channel-5.jpeg">
+               
+            </div>
+
+            <div class="video-info">
+                    
+                <p class="video-title">
+                    Kadane's Algorithm to Maximum Sum Subarray...
+                </p>
+
+                <p class="video-author">
+                    CS Dojo
+                </p>
+                    
+                <p class="video-stats">
+                   519K views &#183; 5 years ago
+                </p>
+            </div>
+        </div>
+    </div>
+
+<div class="video-preview">
+
+        <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnails/thumbnail-6.webp">
+            <div class="video-time">19:59</div>
+        </div>
+        <div class="video-info-grid">
+            <div class="channel-picture">
+
+                <img class="profile-pic" src="channel profie pic/channel-6.jpeg">
+            </div>
+
+            <div class="video-info">
+                <p class="video-title">               
+                   Anything You Can Fit In The Circle I'll Pay For
+                </p>
+                  
+                <p class="video-author">
+                   MrBeast 
+                </p>                 
+                <p class="video-stats">
+                   141M views  &#183; 1 year ago
+                </p>
+            </div>
+        </div>
+    </section>
+
+</main>
+    
+
+
+</div>
+
+
+</body>
+
+</html>

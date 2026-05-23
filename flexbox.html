@@ -1,0 +1,129 @@
+<!-- 
+FLEXBOX
+1] It is basically the flexible box and it takes the place as much as
+   required 
+   *SIMILARITIES WITH GRID*
+2] There is new style called the 'flex' and flex:1 basically means the free space
+   in the grid and flex:2 means it will twicw twice the amount of flex 1
+   *DIFFRENCES WITH THE GRID*
+3] The layout is more rigid for grid and flexbox is flexible 
+4] New flexbox property called 'justify-content' it determines how the elements are layed 
+   out horizontally
+   a)its default value is 'start' for the left side
+   b)another value is 'end' for the right side
+   c)another value is 'center' to align elements to center
+   d)another value is 'space-between' means to align at equal spaces between the elements
+5] New property called 'align-items'
+   a) default value is called 'strech' it streches the vertical spaces
+   b) and another value is 'center' means it will be align at the center and same goes with 'start' and 'end'
+6]'flex-shrink:0;' means dont shrink
+7]width:0; means to shrink
+
+
+-->
+
+
+<!DOCTYPE html>
+<html>
+    <head>
+<title>
+    flex box practice
+</title>
+
+    </head>
+    <body style="padding-bottom:1000px;">
+
+        <div style="display:flex; 
+                    flex-direction: row;
+                    ">
+             <div style="background-color: lightblue;">div 1 text</div>
+            <div style="background-color: lightpink;"> div 2 <p>text</p></div>
+        </div>
+
+
+        <div style="display:flex; 
+                   flex-direction: row;
+                   margin-top: 30px;  
+                   ">
+             <div style="background-color: lightblue;
+                        width:100px ">100px</div>
+            <div style="background-color: lightpink;
+                        flex: 1;"> flex:1 </div>
+        </div>
+
+         <div style="display:flex; 
+                   flex-direction: row;
+                   margin-top: 30px;  
+                   ">
+             <div style="background-color: lightblue;
+                        width:100px; ">100px</div>
+            <div style="background-color: lightpink;
+                        flex: 1;"> flex:1 </div>
+            <div style="background-color: lightblue;
+                        flex:2; ">flex 2</div>
+
+
+        </div>
+           <div style="
+           margin-top: 30px;
+                   height:70px;
+                   border-style: solid;
+                   border-color:grey;
+
+
+                   display:flex; 
+                   flex-direction: row;
+                   justify-content:center;                  
+                   ">
+             <div style="background-color: lightblue;
+                        width:100px; ">100px</div>
+            <div style="background-color: lightpink;
+                        width: 100px;">100px </div>
+            <div style="background-color: lightblue;
+                        width: 100px; ">100px</div>
+        </div>
+
+        <div style="
+           margin-top: 30px;
+                   height:70px;
+                   border-style: solid;
+                   border-color:grey;
+
+
+                   display:flex; 
+                   flex-direction: row;
+                   justify-content:space-between; 
+
+                   ">
+             <div style="background-color: lightblue;
+                        width:100px; ">100px</div>
+            <div style="background-color: lightpink;
+                        width: 100px;">100px </div>
+            <div style="background-color: lightblue;
+                        width: 100px; ">100px</div>
+        </div>
+
+        
+        <div style="
+           margin-top: 30px;
+                   height:70px;
+                   border-style: solid;
+                   border-color:grey;
+
+
+                   display:flex; 
+                   flex-direction: row;
+                   justify-content:space-between; 
+                   align-items:center;
+
+                   ">
+             <div style="background-color: lightblue;
+                        width:100px; ">100px</div>
+            <div style="background-color: lightpink;
+                        width: 100px;">100px </div>
+            <div style="background-color: lightblue;
+                        width: 100px; ">100px</div>
+        </div>
+        
+    </body>
+</html>
